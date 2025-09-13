@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "io.arona74.iceblockfastmelt.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "refmap": "iceblockfastmelt.refmap.json",
+    "mixins": [
+        "FrostedIceBlockMixin"
+    ],
+    "client": [],
+    "server": [],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
